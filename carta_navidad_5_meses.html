@@ -1,0 +1,51 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="UTF-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="theme-color" content="#681f2d">
+<title>Cinco meses contigo ❤️</title>
+<style>
+:root{--cream:#fff6e8;--wine:#681f2d;--gold:#d9b66f}
+*{box-sizing:border-box}body{margin:0;min-height:100vh;display:grid;place-items:center;padding:28px 15px 40px;overflow-x:hidden;color:var(--cream);font-family:Georgia,serif;background:radial-gradient(ellipse at 50% 10%,#8a4b4b55,transparent 45%),linear-gradient(160deg,#24121a,#4a1d2b 60%,#1b1820)}
+.snow{position:fixed;inset:0;pointer-events:none;opacity:.6;background-image:radial-gradient(2px 2px at 8% 18%,white 98%,transparent),radial-gradient(2px 2px at 22% 73%,white 98%,transparent),radial-gradient(2px 2px at 43% 34%,white 98%,transparent),radial-gradient(2px 2px at 67% 12%,white 98%,transparent),radial-gradient(2px 2px at 84% 61%,white 98%,transparent);background-size:250px 270px;animation:snow 18s linear infinite}
+@keyframes snow{to{transform:translateY(100vh)}}
+.wrap{width:min(100%,560px);text-align:center;position:relative;z-index:1}.eyebrow{color:#e6c98d;letter-spacing:.2em;text-transform:uppercase;font:11px Arial;margin-bottom:13px}
+h1{font-size:clamp(30px,8vw,46px);font-weight:normal;margin:0 0 9px}.subtitle{color:#f2dcca;margin:0 0 27px}
+.envelope{position:relative;height:245px;width:min(100%,390px);margin:auto;border-radius:8px;background:#ead6b7;box-shadow:0 22px 55px #10090c88;border:1px solid #e7c987;overflow:hidden;cursor:pointer}
+.envelope:before{content:"";position:absolute;inset:0;background:#d7bd96;clip-path:polygon(0 0,100% 0,50% 62%);z-index:2}
+.envelope:after{content:"";position:absolute;inset:0;background:linear-gradient(35deg,#d1b38a,#f4e4c9);clip-path:polygon(0 100%,0 0,50% 57%,100% 0,100% 100%);z-index:1}
+.peek{position:absolute;left:8%;right:8%;top:18px;height:185px;background:#fffaf0;color:#6b2934;padding:22px 14px;font-style:italic}
+.seal{position:absolute;z-index:4;left:50%;top:55%;transform:translate(-50%,-50%);width:57px;height:57px;border-radius:50%;display:grid;place-items:center;color:#f9e8c5;background:radial-gradient(circle at 35% 30%,#b94a54,#741e31 70%);border:2px solid var(--gold);font-size:25px}
+.tap{margin-top:17px;color:#f1d8c4;font:13px Arial}
+button{border:1px solid var(--gold);background:#6e2634;color:#fff4e4;border-radius:30px;padding:13px 22px;font-size:14px;cursor:pointer;margin-top:18px}
+.letter{display:none;text-align:left;color:#542b2c;background:radial-gradient(ellipse at top left,#fffdf7,transparent 55%),#fff7e9;border:1px solid #d9bd83;border-radius:5px;padding:clamp(23px,6vw,38px);box-shadow:0 20px 60px #10090c88;position:relative;animation:rise .9s ease both}
+.letter:before{content:"";position:absolute;inset:10px;border:1px solid #ddc99f;pointer-events:none}
+@keyframes rise{from{opacity:0;transform:translateY(25px)}to{opacity:1;transform:none}}
+.date{color:#a47d43;text-align:center;letter-spacing:.18em;font:10px Arial;text-transform:uppercase;margin:0 0 24px}
+.letter p{font-size:clamp(16px,4.2vw,18px);line-height:1.78;margin:0 0 17px;position:relative}.heart{text-align:center;color:#9a3445;font-size:24px;margin-top:22px}
+.tree-scene{display:none;margin:28px auto 0;animation:rise 1s ease both}.tree{width:210px;height:260px;margin:auto;position:relative;transform-origin:bottom;animation:grow 1.6s cubic-bezier(.2,.8,.2,1) both}
+@keyframes grow{from{transform:scaleY(0);opacity:.2}to{transform:scaleY(1);opacity:1}}
+.star{position:absolute;top:0;left:50%;transform:translateX(-50%);color:#ffdf8a;font-size:32px;text-shadow:0 0 18px #ffdc80;animation:twinkle 1.8s infinite alternate;z-index:3}
+@keyframes twinkle{to{text-shadow:0 0 28px #fff1b4,0 0 42px #e9c36b;transform:translateX(-50%) scale(1.13)}}
+.tier{position:absolute;left:50%;transform:translateX(-50%);width:0;height:0;border-left:var(--w) solid transparent;border-right:var(--w) solid transparent;border-bottom:var(--h) solid #1d6248;filter:drop-shadow(0 5px 2px #0b291f)}
+.t1{--w:48px;--h:72px;top:27px}.t2{--w:72px;--h:88px;top:70px;border-bottom-color:#1b583f}.t3{--w:96px;--h:105px;top:112px;border-bottom-color:#164b37}
+.trunk{position:absolute;left:calc(50% - 10px);bottom:0;width:20px;height:43px;background:linear-gradient(90deg,#633b27,#9a6741,#56301f)}
+.ornament{position:absolute;width:10px;height:10px;border-radius:50%;z-index:2;box-shadow:0 0 8px currentColor}
+.o1{top:80px;left:91px;background:#d94d56;color:#d94d56}.o2{top:119px;left:65px;background:#e4c16e;color:#e4c16e}.o3{top:139px;left:127px;background:#d94d56;color:#d94d56}.o4{top:174px;left:87px;background:#e4c16e;color:#e4c16e}.o5{top:190px;left:145px;background:#d94d56;color:#d94d56}.o6{top:214px;left:57px;background:#e4c16e;color:#e4c16e}.o7{top:220px;left:111px;background:#d94d56;color:#d94d56}
+.ground{width:245px;height:12px;background:#e8e2d7;border-radius:50%;margin:-1px auto 0;box-shadow:0 0 25px #fff7e8}.footer{color:#e9cda9;font-size:14px;margin-top:16px}.hidden{display:none!important}
+@media(prefers-reduced-motion:reduce){*{animation-duration:.01ms!important;transition-duration:.01ms!important}}
+</style>
+</head>
+<body><div class="snow"></div><main class="wrap">
+<div class="eyebrow">25 de diciembre · cinco meses</div><h1>Una Navidad contigo</h1><p class="subtitle">Un detallito para mi persona favorita ❤️</p>
+<section id="intro"><div class="envelope" id="envelope" role="button" tabindex="0" aria-label="Abrir la carta"><div class="peek">Para mi amor, con todo mi corazón…</div><div class="seal">♥</div></div><p class="tap">Toca el sobre para abrir tu cartita</p><button id="openBtn">Abrir mi regalo ❤️</button></section>
+<article class="letter" id="letter"><p class="date">Para ti, en esta Navidad</p>
+<p>MI VIDAAAAA cómo estás? Yo muy feliz de pasar está extraña fecha contigo y digo extraña porque que loco que 2 fechas tan bonitas se nos hayan juntado pero a la vez que hermoso, sinceramente el mejor regalo es tenerte en mi vida, de verdad espero que está sea la primera navidad juntos de muchas y que sea la última donde estemos separados, que lindo sería que pasáramos estás fechas juntitos, haciendo una casita de gengibre, tomando chocolate calientito, haciendo la cena y disfrutando ^^</p>
+<p>De verdad muchas gracias por permitirme ser tú novio, espero estarte haciendo muy feliz como tú me haces a mi, seguiré mejorando como persona y en más aspectos de mi vida para estar pleno contigo, te adoro demasiado mi corazón ❤️ te mereces todo lo mejor y mi mejor versión como persona</p><p class="heart">♥</p></article>
+<section class="tree-scene" id="treeScene"><div class="tree"><div class="star">✦</div><div class="tier t1"></div><div class="tier t2"></div><div class="tier t3"></div><span class="ornament o1"></span><span class="ornament o2"></span><span class="ornament o3"></span><span class="ornament o4"></span><span class="ornament o5"></span><span class="ornament o6"></span><span class="ornament o7"></span><div class="trunk"></div></div><div class="ground"></div><p class="footer">Feliz Navidad, mi amor. ❤️</p></section>
+</main>
+<script>
+const intro=document.getElementById('intro'),letter=document.getElementById('letter'),tree=document.getElementById('treeScene'),envelope=document.getElementById('envelope');let opened=false;
+function openLetter(){if(opened)return;opened=true;intro.classList.add('hidden');letter.style.display='block';setTimeout(()=>{tree.style.display='block';tree.scrollIntoView({behavior:'smooth',block:'center'});},1500)}
+envelope.addEventListener('click',openLetter);envelope.addEventListener('keydown',e=>{if(e.key==='Enter'||e.key===' '){e.preventDefault();openLetter()}});document.getElementById('openBtn').addEventListener('click',openLetter);
+</script></body></html>
